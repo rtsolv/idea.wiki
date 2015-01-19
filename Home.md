@@ -1,2 +1,2 @@
-[[rails tutorial]]
-[[R Programming]]
+- [[rails tutorial]]
+- [[R Programming]]
