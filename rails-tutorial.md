@@ -44,3 +44,5 @@
 **important**
 - git push heroku
 - heroku run rake db:migrate
+
+[[Chapter 3 Mostly static pages]]
