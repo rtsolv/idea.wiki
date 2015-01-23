@@ -1,2 +1,2 @@
 - [[rails tutorial]]
-- [[R Programming]]
+- [[THE ART OF R PROGRAMMING]]
