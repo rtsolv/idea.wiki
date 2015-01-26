@@ -87,3 +87,6 @@ rfid, 구글이 인수한 nest(온도계 회사),
 
 35
 
+59
+
+http://wtfviz.net
