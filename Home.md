@@ -1,3 +1,3 @@
 - [[rails tutorial]]
 - [[THE ART OF R PROGRAMMING]]
-- [[Visualization]]
+- [[Visualization Lecture 1]]
