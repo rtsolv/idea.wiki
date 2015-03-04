@@ -110,28 +110,46 @@ Force-Directed Graph
 
 
 좋은점은?
-  - 
+  - 구석에 있는 걸 잡아당겼을 때랑 가운데를 잡아당겼을때의 반응이 다름 (영향도를 알 수 있음)
+  - 보라색, 연관된 것 끼리 자동으로 클러스터링
 
 문제는?
  - 산만함
-
-보라색, 자동으로 클러스터링
+ - 이해하기 어렵게 그려질 수도 있음
 
 
 실제 트위터 그래프
 Force-Directed Layout 엔진
 
 14 이 것도 Force-Directed Layout 엔진
-
+이런종류의 그래프를 뭐라고?
+fisheye : http://bost.ocks.org/mike/fisheye/
 누르면 연결된 것들이 나옴
-연결이 겹쳐있어 보기 힘듦
+레이블, 연결이 겹쳐있어 보기 힘듦
 
 Clustered Force Layout
+버블이 서로 관련이 있긴하지만 링크를 표시하지 않음
 관계를 보여줄 때 유용
+
 
 Cicular Layout
 계층적 간선 묶기(hiarachical edge bundling)
 서로 연결되어있는 것을 매우 보기가 힘듦
+간선들이 같이 묶여있느건 연관이 있음, tension을 증가
+
+시각화 설명
+
+인용 네트워크
+색은 저널들을 4개의 그룹으로 나눔
+바깥쪽 링을보면 좀 더 세부 분야로 나누고
+안쪽의 링은 Eigenfactor® Score 라는것을 비율로 해서 각각의 저널을 나타낸 것
+
+초기 모습은, 상위 1000개의 연결들이 그려져있고
+선의 크기와 불투명함은 연결의 강도를 나타냄.
+hierarchical cluster 구조에 이어 베지어 곡선들이 있음
+저널 하나를 선택하거나 분야를 선택하면, 모든 인용 흐름을 보여줌
+색은 원래 노드의 클러스터 색
+
 
 18
 같은 hiarachical edge bundling 이지만 바깥에 커서를 올려놓으면 
