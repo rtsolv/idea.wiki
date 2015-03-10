@@ -3,3 +3,4 @@
 - [[Visualization, Lecture 1]]
 - [[Visualization, Lecture 4]]
 - [[Visualization, Lecture 6]]
+- [[Visualization, Lecture 7]]
