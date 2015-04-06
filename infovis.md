@@ -9,20 +9,23 @@
 - D3.js : 7~8장 [척도](http://pismute.github.io/d3js/07-scale.html) / [축](http://pismute.github.io/d3js/08-axis.html) (pismute)
 
 #### 제3회 2015년 2월 11일
-- CS171 : Lecture 4 Data Models & Visual Variables 
-- D3.js : 9장 갱신, 트랜지션, 모션
+- CS171 : Lecture 4 Data Models & Visual Variables (pismute)
+- D3.js : 9장 [갱신, 트랜지션, 모션](http://codepen.io/seoh/blog/chapter-09) (seoh)
+- 라이트닝톡 : 
 
 #### 제4회 2015년 2월 25일
-- CS171 : Lecture 5 Interaction
+- CS171 : Lecture 5 Interaction (nujabes)
 - D3.js : 
+- 라이트닝톡 : (happyhacking)
 
 #### 제5회 2015년 3월 4일
-- CS171 : Lecture 6 Networks and Process 
+- CS171 : [Lecture 6 Networks and Process](https://github.com/rtsolv/idea/wiki/Visualization%2C-Lecture-6) (junseok)
 - D3.js : 10장 상호작용
+- 라이트닝톡 : (happyhacking)
 
 #### 제6회 2015년 3월 11일
-- CS171 : Lecture 7 Process and Graphs 
-- D3.js : 12장 지오매핑
+- CS171 : Lecture 7 [Process and Graphs](https://github.com/rtsolv/idea/wiki/Visualization%2C-Lecture-7) (junseok)
+- D3.js : 12장 [지오매핑](http://pismute.github.io/d3js/12-geomapping.html) (pismute)
 
 #### 제7회 2015년 3월 18일
 - CS171 : Lecture 9 High-Dimensional Data
