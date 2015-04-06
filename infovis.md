@@ -11,7 +11,7 @@
 #### 제3회 2015년 2월 11일
 - CS171 : Lecture 4 Data Models & Visual Variables (pismute)
 - D3.js : 9장 [갱신, 트랜지션, 모션](http://codepen.io/seoh/blog/chapter-09) (seoh)
-- 라이트닝톡 : 
+- 라이트닝톡 : (nacyot)
 
 #### 제4회 2015년 2월 25일
 - CS171 : Lecture 5 Interaction (nujabes)
@@ -20,7 +20,7 @@
 
 #### 제5회 2015년 3월 4일
 - CS171 : [Lecture 6 Networks and Process](https://github.com/rtsolv/idea/wiki/Visualization%2C-Lecture-6) (junseok)
-- D3.js : 10장 상호작용
+- D3.js : 10장 상호작용 (raccoony)
 - 라이트닝톡 : (happyhacking)
 
 #### 제6회 2015년 3월 11일
@@ -29,7 +29,6 @@
 
 #### 제7회 2015년 3월 18일
 - CS171 : Lecture 9 High-Dimensional Data
-- D3.js : 
  
 #### 제8회 2015년 4월 1일
 - CS171 : Lecture 10 Text Visualizations
